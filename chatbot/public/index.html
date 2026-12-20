@@ -3,49 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Chatbot Nemotron</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
     <div class="chat-container">
-
-        <div class="chat-header">
+        <header class="chat-header">
             <h1>Chatbot AI</h1>
-        </div>
+            <p>NVIDIA Nemotron • Express.js</p>
+        </header>
 
-        <div id="chat-box" class="chat-box">
-
+        <main id="chat-box" class="chat-box" aria-live="polite" aria-label="Riwayat percakapan">
             <div class="message bot">
-                <div class="message-content">
-                    Halo! Ada yang bisa saya bantu?
-                </div>
+                <div class="message-content">Halo! Ada yang bisa saya bantu?</div>
             </div>
-
-        </div>
+        </main>
 
         <form id="chat-form" class="chat-form">
-
             <input
                 type="text"
                 id="user-input"
                 placeholder="Ketik pesan..."
                 autocomplete="off"
+                aria-label="Ketik pesan"
                 required
             >
-
-            <button type="submit">
-                Kirim
-            </button>
-
+            <button type="submit">Kirim</button>
         </form>
-
     </div>
 
     <script src="script.js"></script>
-
 </body>
 </html>
