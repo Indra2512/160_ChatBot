@@ -13,3 +13,22 @@
     --shadow-lg: 0 24px 60px -15px rgba(15, 23, 42, 0.35);
 }
 
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    color: var(--text-main);
+    background:
+        radial-gradient(circle at 15% 15%, var(--bg-glow-1), transparent 45%),
+        radial-gradient(circle at 85% 85%, var(--bg-glow-2), transparent 45%),
+        var(--bg-canvas);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
