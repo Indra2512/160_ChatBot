@@ -32,3 +32,25 @@ body {
     padding: 20px;
 }
 
+.chat-container {
+    width: 100%;
+    max-width: 520px;
+    height: min(720px, 92vh);
+    background: var(--surface);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.chat-header {
+    background: linear-gradient(135deg, #111827 0%, #1e1b4b 60%, #312e81 100%);
+    color: #ffffff;
+    padding: 20px 24px;
+    text-align: left;
+    position: relative;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
